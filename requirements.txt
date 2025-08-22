@@ -1,0 +1,6 @@
+chainlit
+langchain-openai
+langchain
+openai
+python-dotenv
+langchain_community
